@@ -1,0 +1,9 @@
+{
+  "name": "Japanese Step by Step International (Offline v3.0)",
+  "short_name": "JP StepByStep",
+  "start_url": "./japanese_step_by_step_app.html",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#1B365D",
+  "description": "100% Offline-Capable Japanese Course, Handwriting Canvas & Bidirectional Multilingual Translator"
+}

@@ -1,0 +1,25 @@
+name: japanese_step_by_step_web
+description: Japanese Step by Step International v3.0 — Offline-First Edition with Real ML Kit, STT, TTS & Cloud APIs.
+publish_to: 'none'
+version: 3.0.0+30
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.8.0
+  webview_flutter_android: ^3.16.0
+  permission_handler: ^11.3.1
+  connectivity_plus: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/japanese_step_by_step_app.html
